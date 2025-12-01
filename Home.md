@@ -1,6 +1,8 @@
 # Welcome to the wdd130-project-davenport wiki!
 ## Here is where I will place the site-plan: 
+https://1drv.ms/w/c/b12cb1a36203cbdd/IQBRcgTrNpsZQbcqn7k4xvQPAVHUKog4WpznO-viy24rMOM?e=p6FBeQ
 
+Progress page:
 https://gideon-davenport.github.io/wdd130-project-davenport/
 
 
